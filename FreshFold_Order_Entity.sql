@@ -8,15 +8,9 @@ CREATE TABLE IF NOT EXISTS `Order` (
     service_id INT NOT NULL,
     order_date DATE NOT NULL,
     employee_id INT NOT NULL,
-    payment_method VARCHAR(30) NOT NULL,
-    CONSTRAINT fk_order_customer FOREIGN KEY (customer_id)
-        REFERENCES `Customer` (customer_id),
-    CONSTRAINT fk_order_service FOREIGN KEY (service_id)
-        REFERENCES `Service` (service_id),
-    CONSTRAINT fk_order_employee FOREIGN KEY (employee_id)
-        REFERENCES `Employee` (employee_id)
-);
+    payment_method VARCHAR(30) NOT NULL);
 
+  
 INSERT INTO `Order` (order_id, customer_id, service_id, order_date, employee_id, payment_method) VALUES
 (467289, 123890, 425012, '2026-11-24', 143931, 'Cash'),
 (598723, 234789, 836482, '2026-11-25', 243992, 'GCash'),
