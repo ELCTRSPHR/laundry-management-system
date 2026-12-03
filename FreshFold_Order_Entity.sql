@@ -18,11 +18,11 @@ CREATE TABLE IF NOT EXISTS `Order` (
 );
 
 INSERT INTO `Order` (order_id, customer_id, service_id, order_date, employee_id, payment_method) VALUES
-(467289, 123890, '2026-11-24', 143931, 'Cash'),
-(598723, 234789, '2026-11-25', 243992, 'GCash'),
-(623692, 345678, '2026-11-26', 343963, 'Cash'),
-(725236, 456567, '2026-11-27', 443974, 'Card'),
-(815262, 567456, '2026-11-28', 543945, 'GCash');
+(467289, 123890, 425012, '2026-11-24', 143931, 'Cash'),
+(598723, 234789, 836482, '2026-11-25', 243992, 'GCash'),
+(623692, 345678, 836482, '2026-11-26', 343963, 'Cash'),
+(725236, 456567, 872364, '2026-11-27', 443974, 'Card'),
+(815262, 567456, 376476, '2026-11-28', 543945, 'GCash');
 
 SELECT order_id, customer_id, service_id, order_date, employee_id, payment_method
 FROM `Order`
